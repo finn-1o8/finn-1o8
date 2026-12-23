@@ -40,4 +40,4 @@ I work where software engineering meets satellite systems and geospatial analysi
 
 ---
 
-Reach me at **[finanwmkl@gmail.com](mailto:finanwmkl@gmail.com)** · London, UK · open to relocation
+Reach me at **[finanwmkl@gmail.com](mailto:finanwmkl@gmail.com)** · London, UK ·
